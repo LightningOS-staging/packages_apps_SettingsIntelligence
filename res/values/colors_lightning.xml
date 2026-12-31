@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 LightningOS
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <color name="lt_bg">#F7F8FD</color>
+    <color name="lt_container">#ECEEF4</color>
+    <color name="lt_container_high">#E1E4EC</color>
+    <color name="lt_on_surface">#191C22</color>
+    <color name="lt_on_surface_variant">#44474F</color>
+</resources>
