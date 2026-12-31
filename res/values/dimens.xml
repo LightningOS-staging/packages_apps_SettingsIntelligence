@@ -14,6 +14,10 @@
   See the License for the specific language governing permissions and
   limitations under the License.
   -->
+<!--
+    SPDX-FileCopyrightText: 2026 LightningOS
+    SPDX-License-Identifier: Apache-2.0
+-->
 
 <resources>
 
@@ -21,20 +25,23 @@
     <dimen name="dashboard_padding_start">0dp</dimen>
     <dimen name="dashboard_padding_end">0dp</dimen>
     <dimen name="dashboard_padding_top">0dp</dimen>
-    <dimen name="dashboard_padding_bottom">0dp</dimen>
+    <dimen name="dashboard_padding_bottom">16dp</dimen>
 
     <!-- The following two margins need to match, with the caveat that
      the second should be negative. The second one ensures that the icons and text
      align despite the additional padding caused by the search bar's card background. -->
-    <dimen name="search_bar_margin">8dp</dimen>
-    <dimen name="search_bar_negative_margin">-8dp</dimen>
+    <dimen name="search_bar_margin">16dp</dimen>
+    <dimen name="search_bar_negative_margin">-16dp</dimen>
 
-    <dimen name="search_bar_height">48dp</dimen>
+    <dimen name="search_bar_height">56dp</dimen>
     <dimen name="search_bar_text_size">16dp</dimen>
 
     <!-- Dashboard image tile size -->
     <dimen name="dashboard_tile_image_size">24dp</dimen>
 
     <!-- Dashboard tile image margin start / end -->
-    <dimen name="dashboard_tile_image_margin">24dp</dimen>
+    <dimen name="dashboard_tile_image_margin">18dp</dimen>
+
+    <dimen name="search_result_margin">16dp</dimen>
+    <dimen name="search_result_gap">2dp</dimen>
 </resources>
