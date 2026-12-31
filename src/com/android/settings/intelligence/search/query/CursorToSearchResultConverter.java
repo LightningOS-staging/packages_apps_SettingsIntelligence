@@ -13,6 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * SPDX-FileCopyrightText: 2026 LightningOS
+ * SPDX-License-Identifier: Apache-2.0
+ */
 
 package com.android.settings.intelligence.search.query;
 
@@ -27,9 +31,7 @@ import android.graphics.drawable.Drawable;
 import android.os.BadParcelableException;
 import android.text.TextUtils;
 import android.util.Log;
-import android.view.ContextThemeWrapper;
 
-import com.android.settings.intelligence.R;
 import com.android.settings.intelligence.search.ResultPayload;
 import com.android.settings.intelligence.search.ResultPayloadUtils;
 import com.android.settings.intelligence.search.SearchResult;
@@ -164,11 +166,8 @@ public class CursorToSearchResultConverter {
         Context packageContext = contextMap.get(pkgName);
         if (packageContext == null) {
             try {
-                final Context themedAppContext = new ContextThemeWrapper(
-                        mContext, R.style.Theme_Settings);
-                packageContext = new ContextThemeWrapper(
-                        themedAppContext.createPackageContext(pkgName, 0),
-                        themedAppContext.getTheme());
+                packageContext = mContext.createPackageContext(pkgName, 0);
+                packageContext.setTheme(packageContext.getApplicationInfo().theme);
                 contextMap.put(pkgName, packageContext);
             } catch (PackageManager.NameNotFoundException e) {
                 Log.e(TAG, "Cannot create Context for package: " + pkgName);
